@@ -20,6 +20,7 @@ import { createStripeClient, subscriptionBillingMode } from "@kan/stripe";
 import type { User } from "../../common/interfaces/user.interface.js";
 import type { CreateCheckoutSessionDto } from "./dto/billing.dto.js";
 import { db } from "../../common/session.util.js";
+import { syncWorkspaceSeats } from "./workspace-seats.js";
 
 const log = createLogger("billing");
 
@@ -85,6 +86,10 @@ const findRow = async (sub: Stripe.Subscription, conn: typeof db = db) => {
     : undefined;
 };
 
+// A first payment that never went through isn't a used trial.
+const neverPaid = (status: string | null) =>
+  status === "incomplete" || status === "incomplete_expired";
+
 @Injectable()
 export class BillingService {
   private async ensureCustomer(user: User) {
@@ -99,6 +104,47 @@ export class BillingService {
     return customer.id;
   }
 
+  private async assertCanManage(user: User, workspacePublicId: string) {
+    const workspace = await workspaceRepo.getByPublicId(db, workspacePublicId);
+    if (!workspace) throw new NotFoundException("Workspace not found");
+
+    try {
+      await assertPermission(db, user.id, workspace.id, "workspace:manage");
+    } catch {
+      throw new ForbiddenException("Unauthorized");
+    }
+    return workspace;
+  }
+
+  /** One free trial per Stripe customer and per workspace. */
+  private async trialEligible(
+    stripeCustomerId: string | null | undefined,
+    workspacePublicId: string | undefined,
+  ) {
+    if (stripeCustomerId) {
+      const prior = await createStripeClient().subscriptions.list({
+        customer: stripeCustomerId,
+        status: "all",
+        limit: 100,
+      });
+      if (prior.data.some((sub) => !neverPaid(sub.status))) return false;
+    }
+    if (!workspacePublicId) return true;
+    const rows = await subscriptionRepo.getByReferenceId(db, workspacePublicId);
+    return !rows.some(
+      (row) => row.stripeSubscriptionId && !neverPaid(row.status),
+    );
+  }
+
+  async trialEligibility(user: User, workspacePublicId?: string) {
+    if (workspacePublicId) await this.assertCanManage(user, workspacePublicId);
+    const stripeCustomerId = (await userRepo.getById(db, user.id))
+      ?.stripeCustomerId;
+    return {
+      eligible: await this.trialEligible(stripeCustomerId, workspacePublicId),
+    };
+  }
+
   async createCheckoutSession(user: User, input: CreateCheckoutSessionDto) {
     if (input.plan !== "team")
       throw new BadRequestException(
@@ -107,21 +153,23 @@ export class BillingService {
 
     const workspacePublicId = input.workspacePublicId ?? generateUID();
 
+    let quantity = 1;
     if (input.workspacePublicId) {
-      const workspace = await workspaceRepo.getByPublicId(
-        db,
+      const workspace = await this.assertCanManage(
+        user,
         input.workspacePublicId,
       );
-      if (!workspace) throw new NotFoundException("Workspace not found");
-
-      try {
-        await assertPermission(db, user.id, workspace.id, "workspace:manage");
-      } catch {
-        throw new ForbiddenException("Unauthorized");
-      }
+      quantity = Math.max(
+        1,
+        await memberRepo.getCountByWorkspaceId(db, workspace.id),
+      );
     }
 
     const stripeCustomerId = await this.ensureCustomer(user);
+    const trial = await this.trialEligible(
+      stripeCustomerId,
+      input.workspacePublicId,
+    );
 
     let subscriptionId: number | undefined;
     if (input.workspacePublicId) {
@@ -146,9 +194,9 @@ export class BillingService {
       mode: "subscription",
       payment_method_collection: "always",
       allow_promotion_codes: true,
-      line_items: [{ price: priceId, quantity: 1 }],
+      line_items: [{ price: priceId, quantity }],
       subscription_data: {
-        trial_period_days: 14,
+        ...(trial && { trial_period_days: 14 }),
         billing_mode: subscriptionBillingMode,
         ...(subscriptionId && {
           metadata: { subscriptionId: String(subscriptionId) },
@@ -211,6 +259,15 @@ export class BillingService {
       case "customer.subscription.created":
       case "customer.subscription.updated":
         return this.onSubscriptionChanged(event.data.object);
+      case "customer.subscription.trial_will_end":
+        return this.reconcileSeats(event.data.object.id);
+      case "invoice.upcoming": {
+        const subscriptionId = idOf(
+          event.data.object.parent?.subscription_details?.subscription,
+        );
+        if (subscriptionId) await this.reconcileSeats(subscriptionId);
+        return;
+      }
       case "customer.subscription.deleted":
         return this.onSubscriptionDeleted(event.data.object);
       default:
@@ -275,6 +332,8 @@ export class BillingService {
       else await subscriptionRepo.create(txDb, values);
     });
 
+    if (plan === "team" && !newWorkspace) await this.reconcileSeats(sub.id);
+
     if (plan === "pro") {
       const workspace = await workspaceRepo.getByPublicId(
         db,
@@ -302,8 +361,33 @@ export class BillingService {
       row.referenceId &&
       fields.plan &&
       (sub.status === "active" || sub.status === "trialing")
-    )
+    ) {
       await workspaceRepo.update(db, row.referenceId, { plan: fields.plan });
+      if (fields.plan === "team") await this.reconcileSeats(sub.id);
+    }
+  }
+
+  private async reconcileSeats(subscriptionId: string) {
+    const row = await subscriptionRepo.getByStripeSubscriptionId(
+      db,
+      subscriptionId,
+    );
+    if (!row?.referenceId || row.plan !== "team" || row.partnerTier != null)
+      return;
+    const workspace = await workspaceRepo.getByPublicId(db, row.referenceId);
+    if (!workspace) return;
+    await memberRepo.withWorkspaceLock(db, workspace.id, async (connection) => {
+      const subscriptions = await subscriptionRepo.getByReferenceId(
+        connection,
+        workspace.publicId,
+      );
+      await syncWorkspaceSeats(
+        connection,
+        workspace.id,
+        subscriptions,
+        subscriptionId,
+      );
+    });
   }
 
   private async onSubscriptionDeleted(sub: Stripe.Subscription) {

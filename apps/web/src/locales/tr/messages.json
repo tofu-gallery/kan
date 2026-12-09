@@ -119,7 +119,7 @@
     "origin": [
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        417
+        419
       ]
     ],
     "translation": "{0} pano içe aktarılamadı. Lütfen tekrar deneyin veya sorun devam ederse destek ekibiyle iletişime geçin."
@@ -135,7 +135,7 @@
     "origin": [
       [
         "src/views/board/components/CalendarView.tsx",
-        474
+        476
       ]
     ],
     "translation": "Son tarihi gelen {0} kart"
@@ -199,7 +199,7 @@
     "origin": [
       [
         "src/views/board/index.tsx",
-        863
+        869
       ]
     ],
     "translation": "{0} bulunamadı"
@@ -215,7 +215,7 @@
     "origin": [
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        365
+        367
       ]
     ],
     "translation": "{board} Trello'da bulunamadı."
@@ -231,7 +231,7 @@
     "origin": [
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        370
+        372
       ]
     ],
     "translation": "{board} içe aktarılamadı. Lütfen tekrar deneyin veya sorun devam ederse destek ekibiyle iletişime geçin."
@@ -247,7 +247,7 @@
     "origin": [
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        532
+        534
       ]
     ],
     "translation": "{boardCount, plural, one {Panoyu içe aktar (1)} other {Panoları içe aktar ({boardCount})}}"
@@ -297,7 +297,7 @@
     "origin": [
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        340
+        342
       ]
     ],
     "translation": "{projectCount, plural, one {Projeyi içe aktar (1)} other {Projeleri içe aktar ({projectCount})}}"
@@ -326,7 +326,7 @@
     "origin": [
       [
         "src/views/board/components/CalendarView.tsx",
-        409
+        411
       ]
     ],
     "translation": "+ {overflowCount} tane daha"
@@ -466,7 +466,7 @@
     "origin": [
       [
         "src/views/board/components/CalendarView.tsx",
-        565
+        568
       ]
     ],
     "translation": "14 günlük ücretsiz deneme · istediğiniz zaman iptal edin"
@@ -774,7 +774,7 @@
     "origin": [
       [
         "src/views/board/components/CalendarView.tsx",
-        505
+        507
       ],
       [
         "src/views/board/components/List.tsx",
@@ -1149,7 +1149,7 @@
         312
       ]
     ],
-    "translation": "Yeni bir üye eklemek, kullanıcı başına ek olarak {price} ({billingType}) maliyetli olacaktır."
+    "translation": "Yeni bir üye eklemek, kullanıcı başına ek {price} ({billingType}) ücrete tabidir."
   },
   "D7_JvJ": {
     "message": "Adjust the square crop to fit your avatar.",
@@ -1422,7 +1422,7 @@
     "origin": [
       [
         "src/views/onboarding/select-plan/index.tsx",
-        80
+        81
       ]
     ],
     "translation": "Yıllık"
@@ -1634,7 +1634,7 @@
     "origin": [
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        501
+        503
       ]
     ],
     "translation": "Arşivlenmiş listeler ve kartlar içe aktarılmaz."
@@ -1681,7 +1681,7 @@
         80
       ]
     ],
-    "translation": "\"{webhookName}\" web kancasını silmek istediğinizden emin misiniz? Bu işlem geri alınamaz."
+    "translation": "\"{webhookName}\" webhook'unu silmek istediğinizden emin misiniz? Bu işlem geri alınamaz."
   },
   "BhDZlc": {
     "message": "Are you sure you want to delete the workspace {0}?",
@@ -1817,7 +1817,7 @@
         173
       ]
     ],
-    "translation": "<0>{0}</0> kişisini karta atadı"
+    "translation": "<0>{0}</0> adlı üyeyi karta atadı"
   },
   "JUce1S": {
     "message": "Assignees",
@@ -1962,7 +1962,7 @@
     "origin": [
       [
         "src/views/onboarding/select-plan/index.tsx",
-        103
+        104
       ]
     ],
     "translation": "Birlikte iş birliği yapmak ve daha hızlı ilerlemek isteyen ekipler için en iyisi."
@@ -2071,7 +2071,7 @@
       ],
       [
         "src/views/board/index.tsx",
-        835
+        841
       ],
       [
         "src/views/board/members/index.tsx",
@@ -2175,7 +2175,7 @@
     "origin": [
       [
         "src/views/board/index.tsx",
-        853
+        859
       ]
     ],
     "translation": "Pano adı"
@@ -2262,7 +2262,7 @@
         51
       ]
     ],
-    "translation": "Pano URL'si yalnızca harf, rakam ve kısa çizgi içerebilir"
+    "translation": "Pano URL'si yalnızca harf, rakam ve tire içerebilir"
   },
   "gv5kbo": {
     "message": "Board URL cannot exceed 60 characters",
@@ -2290,7 +2290,7 @@
         87
       ]
     ],
-    "translation": "Pano URL'si panoya kopyalandı"
+    "translation": "Pano URL'si kopyalandı"
   },
   "spRiNh": {
     "message": "Board URL is required",
@@ -2948,7 +2948,7 @@
       ],
       [
         "src/views/onboarding/select-plan/index.tsx",
-        252
+        261
       ],
       [
         "src/views/settings/components/Avatar.tsx",
@@ -2976,6 +2976,30 @@
       ]
     ],
     "translation": "İptal"
+  },
+  "0TllC8": {
+    "message": "Cancel anytime",
+    "placeholders": {},
+    "comments": [],
+    "origin": [
+      [
+        "src/views/board/components/CalendarView.tsx",
+        569
+      ]
+    ],
+    "translation": ""
+  },
+  "CAjul7": {
+    "message": "Cancel anytime.",
+    "placeholders": {},
+    "comments": [],
+    "origin": [
+      [
+        "src/views/onboarding/select-plan/index.tsx",
+        173
+      ]
+    ],
+    "translation": ""
   },
   "kryGs-": {
     "message": "Card",
@@ -3056,7 +3080,7 @@
     "origin": [
       [
         "src/views/board/index.tsx",
-        951
+        957
       ]
     ],
     "translation": "Kart taşındı"
@@ -3119,7 +3143,7 @@
         53
       ]
     ],
-    "translation": "Kartın arşivden çıkarıldı"
+    "translation": "Kart arşivden çıkarıldı"
   },
   "rQXTmd": {
     "message": "Card URL copied to clipboard",
@@ -3139,7 +3163,7 @@
         42
       ]
     ],
-    "translation": "Kart URL'si panoya kopyalandı"
+    "translation": "Kart URL'si kopyalandı"
   },
   "Ccpbzh": {
     "message": "Cards",
@@ -3187,7 +3211,7 @@
         212
       ]
     ],
-    "translation": "Şifreyi Değiştir"
+    "translation": "Parolayı Değiştir"
   },
   "fzGyWs": {
     "message": "Change the application font size.",
@@ -3313,7 +3337,7 @@
     "origin": [
       [
         "src/views/onboarding/select-plan/index.tsx",
-        162
+        167
       ]
     ],
     "translation": "Bir plan seçin"
@@ -3629,7 +3653,7 @@
         184
       ]
     ],
-    "translation": "Yeni şifrenizi onaylayın"
+    "translation": "Yeni parolanızı onaylayın"
   },
   "t0qQZE": {
     "message": "Confirm your password",
@@ -3641,7 +3665,7 @@
         109
       ]
     ],
-    "translation": "Şifrenizi onaylayın"
+    "translation": "Parolanızı onaylayın"
   },
   "iSLIjg": {
     "message": "Connect",
@@ -3650,7 +3674,7 @@
     "origin": [
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        191
+        193
       ]
     ],
     "translation": "Bağlan"
@@ -3674,7 +3698,7 @@
     "origin": [
       [
         "src/views/settings/IntegrationsSettings.tsx",
-        236
+        238
       ]
     ],
     "translation": "GitHub'ı bağla"
@@ -3686,7 +3710,7 @@
     "origin": [
       [
         "src/views/settings/IntegrationsSettings.tsx",
-        195
+        197
       ]
     ],
     "translation": "Trello'yu bağla"
@@ -3711,7 +3735,7 @@
     "origin": [
       [
         "src/views/settings/IntegrationsSettings.tsx",
-        207
+        209
       ]
     ],
     "translation": "Projeleri içe aktarmak için GitHub hesabınızı bağlayın."
@@ -3795,7 +3819,7 @@
     "origin": [
       [
         "src/views/onboarding/select-plan/index.tsx",
-        258
+        267
       ],
       [
         "src/views/onboarding/workspace-details/index.tsx",
@@ -3814,7 +3838,7 @@
         453
       ]
     ],
-    "translation": " ile devam et"
+    "translation": "Şununla devam et: "
   },
   "gkzAEM": {
     "message": "Continue with {0}",
@@ -4187,11 +4211,11 @@
     "origin": [
       [
         "src/views/board/index.tsx",
-        159
+        160
       ],
       [
         "src/views/board/index.tsx",
-        1016
+        1023
       ]
     ],
     "translation": "Yeni liste oluştur"
@@ -4738,7 +4762,7 @@
     "origin": [
       [
         "src/views/settings/IntegrationsSettings.tsx",
-        216
+        218
       ]
     ],
     "translation": "GitHub bağlantısını kes"
@@ -4750,7 +4774,7 @@
     "origin": [
       [
         "src/views/settings/IntegrationsSettings.tsx",
-        180
+        182
       ]
     ],
     "translation": "Trello bağlantısını kes"
@@ -4934,7 +4958,7 @@
         39
       ]
     ],
-    "translation": "Hesabın yok mu? <0><1>Kaydol</1></0>"
+    "translation": "Hesabınız yok mu? <0><1>Kaydolun</1></0>"
   },
   "DPfwMq": {
     "message": "Done",
@@ -5002,7 +5026,7 @@
         147
       ]
     ],
-    "translation": "Bitiş tarihi"
+    "translation": "Son tarih"
   },
   "ri1hHe": {
     "message": "Due next month",
@@ -6068,7 +6092,7 @@
         40
       ]
     ],
-    "translation": "Panonun menüsündeki Arşivlenen kartlar bölümünde bulabilirsiniz."
+    "translation": "Panonun menüsündeki Arşivlenmiş kartlar bölümünde bulabilirsiniz."
   },
   "o1n7hQ": {
     "message": "Follow our <0>step-by-step guide</0> to bring your Trello boards across in a few clicks.",
@@ -6117,7 +6141,7 @@
         58
       ]
     ],
-    "translation": "Şifremi unuttum | kan.bn"
+    "translation": "Parolamı unuttum | kan.bn"
   },
   "UNMVei": {
     "message": "Forgot password?",
@@ -6129,7 +6153,7 @@
         435
       ]
     ],
-    "translation": "Şifrenizi mi unuttunuz?"
+    "translation": "Parolanızı mı unuttunuz?"
   },
   "glx6on": {
     "message": "Forgot your password?",
@@ -6141,7 +6165,7 @@
         60
       ]
     ],
-    "translation": "Şifrenizi mi unuttunuz?"
+    "translation": "Parolanızı mı unuttunuz?"
   },
   "2POOFK": {
     "message": "Free",
@@ -6150,11 +6174,11 @@
     "origin": [
       [
         "src/views/onboarding/select-plan/index.tsx",
-        94
+        95
       ],
       [
         "src/views/onboarding/select-plan/index.tsx",
-        95
+        96
       ],
       [
         "src/views/pricing/components/FeatureComparisonTable.tsx",
@@ -6306,7 +6330,7 @@
     "origin": [
       [
         "src/views/board/index.tsx",
-        998
+        1005
       ]
     ],
     "translation": "Yeni bir liste oluşturarak başlayın"
@@ -6372,7 +6396,7 @@
       ],
       [
         "src/views/settings/IntegrationsSettings.tsx",
-        203
+        205
       ]
     ],
     "translation": "GitHub"
@@ -6512,7 +6536,7 @@
     "origin": [
       [
         "src/views/onboarding/select-plan/index.tsx",
-        96
+        97
       ]
     ],
     "translation": "Yeni başlayan ve yalnızca temel özelliklere ihtiyaç duyan bireyler için idealdir."
@@ -6672,7 +6696,7 @@
         30
       ]
     ],
-    "translation": "Yapay zekâ ajanları Kan ile nasıl çalışır?"
+    "translation": "Yapay zeka ajanları Kan ile nasıl çalışır?"
   },
   "WI4eGo": {
     "message": "How do I get a custom URL?",
@@ -6869,11 +6893,11 @@
     "origin": [
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        227
+        229
       ],
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        406
+        408
       ]
     ],
     "translation": "İçe aktarma tamamlandı"
@@ -6885,15 +6909,15 @@
     "origin": [
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        240
+        242
       ],
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        414
+        416
       ],
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        433
+        435
       ]
     ],
     "translation": "İçe aktarma başarısız oldu"
@@ -6969,7 +6993,7 @@
         152
       ]
     ],
-    "translation": "içinde"
+    "translation": "Konum:"
   },
   "WbTDwg": {
     "message": "In Progress",
@@ -7117,7 +7141,7 @@
         214
       ]
     ],
-    "translation": "Davet bağlantısı panoya kopyalandı"
+    "translation": "Davet bağlantısı kopyalandı"
   },
   "D9ROdV": {
     "message": "Invite links",
@@ -7276,7 +7300,7 @@
     "origin": [
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        363
+        365
       ]
     ],
     "translation": "Kan, Trello'da {board} panosunu açamadı. Trello bağlantısını yeniden kurup tekrar içe aktarmayı deneyin."
@@ -7952,7 +7976,7 @@
         454
       ]
     ],
-    "translation": "sihirli bağlantı"
+    "translation": "giriş bağlantısı"
   },
   "DbZgsJ": {
     "message": "Make template",
@@ -8226,7 +8250,7 @@
     "origin": [
       [
         "src/views/onboarding/select-plan/index.tsx",
-        79
+        80
       ],
       [
         "src/views/pricing/index.tsx",
@@ -8331,7 +8355,7 @@
         52
       ]
     ],
-    "translation": "“Duplicate notification emails” kartını Tamamlandı listesine taşıdı ve ekip için bir yorum bıraktı."
+    "translation": "“Duplicate notification emails” kartını Bitti listesine taşıdı ve ekip için bir yorum bıraktı."
   },
   "BOqTi5": {
     "message": "moved the card from <0>{0}</0> to<1>{1}</1>",
@@ -8374,7 +8398,7 @@
         258
       ]
     ],
-    "translation": "Web kancam"
+    "translation": "Webhook'um"
   },
   "6YtxFj": {
     "message": "Name",
@@ -8435,7 +8459,7 @@
     "origin": [
       [
         "src/views/board/components/CalendarView.tsx",
-        556
+        558
       ]
     ],
     "translation": "Son tarihi yaklaşan işleri asla gözden kaçırmayın"
@@ -8527,7 +8551,7 @@
     "origin": [
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        556
+        558
       ]
     ],
     "translation": "Yeni içe aktarma"
@@ -8555,7 +8579,7 @@
       ],
       [
         "src/views/board/index.tsx",
-        919
+        925
       ]
     ],
     "translation": "Yeni liste"
@@ -8663,7 +8687,7 @@
     "origin": [
       [
         "src/views/board/components/CalendarView.tsx",
-        325
+        327
       ]
     ],
     "translation": "Gelecek ay"
@@ -8751,7 +8775,7 @@
     "origin": [
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        471
+        473
       ]
     ],
     "translation": "Pano bulunamadı"
@@ -8775,10 +8799,10 @@
     "origin": [
       [
         "src/views/board/components/CalendarView.tsx",
-        511
+        513
       ]
     ],
-    "translation": "Süresi dolan kart yok"
+    "translation": "Son tarihi gelen kart yok"
   },
   "OpNhRn": {
     "message": "No credit card required",
@@ -8848,7 +8872,7 @@
     "origin": [
       [
         "src/views/board/index.tsx",
-        994
+        1001
       ]
     ],
     "translation": "Liste yok"
@@ -8860,7 +8884,7 @@
     "origin": [
       [
         "src/views/board/index.tsx",
-        999
+        1006
       ]
     ],
     "translation": "Henüz hiç liste oluşturulmadı"
@@ -8884,7 +8908,7 @@
     "origin": [
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        281
+        283
       ]
     ],
     "translation": "Proje bulunamadı"
@@ -9020,7 +9044,7 @@
     "origin": [
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        360
+        362
       ]
     ],
     "translation": "Panolarınızdan biri"
@@ -9557,6 +9581,18 @@
     ],
     "translation": "Bir tarih seçin..."
   },
+  "vylyPT": {
+    "message": "Pick a plan to get started.",
+    "placeholders": {},
+    "comments": [],
+    "origin": [
+      [
+        "src/views/onboarding/select-plan/index.tsx",
+        176
+      ]
+    ],
+    "translation": ""
+  },
   "Oi-J-N": {
     "message": "Pick a plan to get started. All paid plans include a 14-day free trial.",
     "placeholders": {},
@@ -9564,7 +9600,7 @@
     "origin": [
       [
         "src/views/onboarding/select-plan/index.tsx",
-        167
+        175
       ]
     ],
     "translation": "Başlamak için bir plan seçin. Tüm ücretli planlar 14 günlük ücretsiz deneme içerir."
@@ -9631,7 +9667,7 @@
         25
       ]
     ],
-    "translation": "Lütfen yeni şifrenizi onaylayın"
+    "translation": "Lütfen yeni parolanızı onaylayın"
   },
   "OtjenF": {
     "message": "Please enter a valid email address",
@@ -9675,7 +9711,7 @@
         101
       ]
     ],
-    "translation": "Lütfen geçerli bir şifre girin"
+    "translation": "Lütfen geçerli bir parola girin"
   },
   "jEw0Mr": {
     "message": "Please enter a valid URL",
@@ -9764,11 +9800,11 @@
       ],
       [
         "src/views/board/index.tsx",
-        306
+        312
       ],
       [
         "src/views/board/index.tsx",
-        371
+        377
       ],
       [
         "src/views/board/members/components/AddBoardMemberForm.tsx",
@@ -9788,11 +9824,11 @@
       ],
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        241
+        243
       ],
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        434
+        436
       ],
       [
         "src/views/card/components/ActivityList.tsx",
@@ -10009,7 +10045,7 @@
     "origin": [
       [
         "src/views/board/components/CalendarView.tsx",
-        308
+        310
       ]
     ],
     "translation": "Önceki ay"
@@ -10238,7 +10274,7 @@
         128
       ]
     ],
-    "translation": "Herkese açık pano URL'si panoya kopyalandı"
+    "translation": "Herkese açık pano URL'si kopyalandı"
   },
   "ABCjd9": {
     "message": "Publishing",
@@ -10339,7 +10375,7 @@
         83
       ]
     ],
-    "translation": "Şifrenizi hatırladınız mı? <0><1>Giriş yapın</1></0>"
+    "translation": "Parolanızı hatırladınız mı? <0><1>Giriş yapın</1></0>"
   },
   "qlAIQ1": {
     "message": "Remote",
@@ -10379,7 +10415,7 @@
         337
       ]
     ],
-    "translation": "Bitiş tarihini kaldır"
+    "translation": "Son tarihi kaldır"
   },
   "cILfnJ": {
     "message": "Remove file",
@@ -10542,7 +10578,7 @@
         325
       ]
     ],
-    "translation": "bitiş tarihini kaldırdı"
+    "translation": "son tarihi kaldırdı"
   },
   "NypLoL": {
     "message": "renamed a checklist",
@@ -10626,7 +10662,7 @@
         124
       ]
     ],
-    "translation": "Şifreyi sıfırla"
+    "translation": "Parolayı sıfırla"
   },
   "S57AHL": {
     "message": "Reset password | kan.bn",
@@ -10638,7 +10674,7 @@
         79
       ]
     ],
-    "translation": "Şifreyi sıfırla | kan.bn"
+    "translation": "Parolayı sıfırla | kan.bn"
   },
   "e4hPSt": {
     "message": "Reset to role defaults",
@@ -10907,7 +10943,7 @@
         110
       ]
     ],
-    "translation": "Koltuk sınırına ulaşıldı"
+    "translation": "Kullanıcı sınırına ulaşıldı"
   },
   "MpFIca": {
     "message": "seats",
@@ -10923,7 +10959,7 @@
         333
       ]
     ],
-    "translation": "koltuk"
+    "translation": "kullanıcı"
   },
   "e1v-J3": {
     "message": "Secret (optional)",
@@ -10968,7 +11004,7 @@
     "origin": [
       [
         "src/views/board/components/CalendarView.tsx",
-        559
+        561
       ]
     ],
     "translation": "Tüm kartlarınızı ay boyunca görüntüleyin, ardından yeniden planlamak için sürükleyip bırakın. Ücretli planlarda kullanılabilir."
@@ -11058,11 +11094,11 @@
     "origin": [
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        313
+        315
       ],
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        506
+        508
       ]
     ],
     "translation": "Tümünü seç"
@@ -11086,7 +11122,7 @@
     "origin": [
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        191
+        193
       ]
     ],
     "translation": "Kaynak seçin"
@@ -11126,7 +11162,7 @@
         67
       ]
     ],
-    "translation": "Kendi sunucunda barındırma"
+    "translation": "Kendi sunucunuzda barındırma"
   },
   "2gkp_u": {
     "message": "Self-hosting help",
@@ -11138,7 +11174,7 @@
         38
       ]
     ],
-    "translation": "Kendi sunucunda barındırma yardımı"
+    "translation": "Kendi sunucunuzda barındırma yardımı"
   },
   "f2zPy_": {
     "message": "Self-hosting? Set <0>{CREDENTIALS_ENV_HINT}</0> to enable email and password sign in, or configure an OAuth provider. See the <1>self-hosting guide</1>.",
@@ -11154,7 +11190,7 @@
         360
       ]
     ],
-    "translation": "Kendi sunucunuzda mı barındırıyorsunuz? E-posta ve parola ile girişi etkinleştirmek için <0>{CREDENTIALS_ENV_HINT}</0> değerini ayarlayın veya bir OAuth sağlayıcısı yapılandırın. <1>Kendi sunucunda barındırma kılavuzuna</1> göz atın."
+    "translation": "Kendi sunucunuzda mı barındırıyorsunuz? E-posta ve parola ile girişi etkinleştirmek için <0>{CREDENTIALS_ENV_HINT}</0> değerini ayarlayın veya bir OAuth sağlayıcısı yapılandırın. <1>Kendi sunucunuzda barındırma kılavuzuna</1> göz atın."
   },
   "RoafuO": {
     "message": "Send feedback",
@@ -11459,7 +11495,7 @@
     "origin": [
       [
         "src/views/onboarding/select-plan/index.tsx",
-        331
+        340
       ],
       [
         "src/views/onboarding/workspace-details/index.tsx",
@@ -11676,7 +11712,7 @@
     "origin": [
       [
         "src/views/onboarding/select-plan/index.tsx",
-        93
+        94
       ]
     ],
     "translation": "Solo"
@@ -11700,7 +11736,7 @@
     "origin": [
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        413
+        415
       ]
     ],
     "translation": "Bazı panolar içe aktarılmadı"
@@ -11819,7 +11855,7 @@
     "origin": [
       [
         "src/views/onboarding/select-plan/index.tsx",
-        166
+        172
       ]
     ],
     "translation": "14 günlük ücretsiz denemenizi başlatın, istediğiniz zaman iptal edin."
@@ -11956,10 +11992,10 @@
     "origin": [
       [
         "src/views/onboarding/select-plan/index.tsx",
-        100
+        101
       ]
     ],
-    "translation": "Takım"
+    "translation": "Team"
   },
   "bff61F": {
     "message": "Team Plan",
@@ -11979,7 +12015,7 @@
         324
       ]
     ],
-    "translation": "Takım Planı"
+    "translation": "Team Planı"
   },
   "4fCSox": {
     "message": "Team plans start with a 14-day free trial. You can switch plans or cancel anytime.",
@@ -11991,7 +12027,7 @@
         41
       ]
     ],
-    "translation": "Takım planları 14 günlük ücretsiz deneme ile başlar. Planınızı istediğiniz zaman değiştirebilir veya iptal edebilirsiniz."
+    "translation": "Team planları 14 günlük ücretsiz deneme ile başlar. Planınızı istediğiniz zaman değiştirebilir veya iptal edebilirsiniz."
   },
   "CAL6E9": {
     "message": "Teams",
@@ -12007,7 +12043,7 @@
         47
       ]
     ],
-    "translation": "Takımlar"
+    "translation": "Teams"
   },
   "_K2CvV": {
     "message": "Template",
@@ -12016,11 +12052,11 @@
     "origin": [
       [
         "src/views/board/index.tsx",
-        835
+        841
       ],
       [
         "src/views/board/index.tsx",
-        872
+        878
       ]
     ],
     "translation": "Şablon"
@@ -12083,7 +12119,7 @@
         121
       ]
     ],
-    "translation": "Şablon URL'si panoya kopyalandı"
+    "translation": "Şablon URL'si kopyalandı"
   },
   "iTylMl": {
     "message": "Templates",
@@ -12244,7 +12280,7 @@
         32
       ]
     ],
-    "translation": "Pano {0} konumuna taşındı."
+    "translation": "Pano {0} çalışma alanına taşındı."
   },
   "C6gv54": {
     "message": "The board has been unarchived.",
@@ -12256,7 +12292,7 @@
         66
       ]
     ],
-    "translation": "Panonun arşivi kaldırıldı."
+    "translation": "Pano arşivden çıkarıldı."
   },
   "nKBUeF": {
     "message": "The card has been duplicated.",
@@ -12298,7 +12334,7 @@
     "origin": [
       [
         "src/views/board/index.tsx",
-        952
+        958
       ]
     ],
     "translation": "Kart artık {listName} listesinde."
@@ -12690,7 +12726,7 @@
         99
       ]
     ],
-    "translation": "Talep kimliği panoya kopyalandı"
+    "translation": "Destek talebi kimliği kopyalandı"
   },
   "MHrjPM": {
     "message": "Title",
@@ -12744,7 +12780,7 @@
     "origin": [
       [
         "src/views/board/components/CalendarView.tsx",
-        320
+        322
       ],
       [
         "src/views/board/components/CardContextMenu.tsx",
@@ -12852,10 +12888,22 @@
     "origin": [
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        368
+        370
       ]
     ],
     "translation": "Trello şu anda meşgul. Lütfen birkaç dakika içinde {board} panosunu tekrar içe aktarmayı deneyin."
+  },
+  "DfKGno": {
+    "message": "Trello isn't set up on this instance. An administrator needs to set TRELLO_APP_API_KEY and TRELLO_APP_SECRET.",
+    "placeholders": {},
+    "comments": [],
+    "origin": [
+      [
+        "src/views/settings/IntegrationsSettings.tsx",
+        170
+      ]
+    ],
+    "translation": ""
   },
   "HO-uOC": {
     "message": "Triaging",
@@ -12945,7 +12993,7 @@
         43
       ]
     ],
-    "translation": "İki kart incelemede takılı kaldı: Faturalama sayfası ve Davet bağlantıları. İkisi de 3 gündür güncellenmedi."
+    "translation": "İki kart incelemede takılı kaldı: Faturalandırma sayfası ve Davet bağlantıları. İkisi de 3 gündür güncellenmedi."
   },
   "ghqAiU": {
     "message": "Type / for commands, @ to mention",
@@ -13412,7 +13460,7 @@
       ],
       [
         "src/views/board/index.tsx",
-        370
+        376
       ],
       [
         "src/views/board/useCardQuickActions.ts",
@@ -13492,7 +13540,7 @@
     "origin": [
       [
         "src/views/board/index.tsx",
-        305
+        311
       ],
       [
         "src/views/card/components/ListSelector.tsx",
@@ -13623,7 +13671,7 @@
         184
       ]
     ],
-    "translation": "<0>{0}</0> kişisinin karta atamasını kaldırdı"
+    "translation": "<0>{0}</0> adlı üyenin karttaki atamasını kaldırdı"
   },
   "hAMddS": {
     "message": "unassigned themselves from the card",
@@ -13764,7 +13812,7 @@
         332
       ]
     ],
-    "translation": "Sınırsız koltuk"
+    "translation": "Sınırsız kullanıcı"
   },
   "EkH9pt": {
     "message": "Update",
@@ -13877,7 +13925,7 @@
     "origin": [
       [
         "src/views/board/components/CalendarView.tsx",
-        562
+        564
       ],
       [
         "src/views/members/index.tsx",
@@ -13885,7 +13933,7 @@
       ],
       [
         "src/views/onboarding/select-plan/index.tsx",
-        257
+        266
       ]
     ],
     "translation": "Yükselt"
@@ -13897,7 +13945,7 @@
     "origin": [
       [
         "src/views/onboarding/select-plan/index.tsx",
-        162
+        167
       ]
     ],
     "translation": "Planınızı yükseltin"
@@ -14222,7 +14270,7 @@
         72
       ]
     ],
-    "translation": "{emailSentTo} adresine bir şifre sıfırlama bağlantısı gönderdik."
+    "translation": "{emailSentTo} adresine bir parola sıfırlama bağlantısı gönderdik."
   },
   "an6ayw": {
     "message": "Webhook created",
@@ -14294,7 +14342,7 @@
         25
       ]
     ],
-    "translation": "Webhook adı zorunludur"
+    "translation": "Webhook adı gereklidir"
   },
   "N1eQmK": {
     "message": "Webhook options",
@@ -14358,7 +14406,7 @@
         29
       ]
     ],
-    "translation": "Webhook URL'si zorunludur"
+    "translation": "Webhook URL'si gereklidir"
   },
   "v1kQyJ": {
     "message": "Webhooks",
@@ -14856,7 +14904,7 @@
         68
       ]
     ],
-    "translation": "Şifrenizi değiştirmek üzeresiniz."
+    "translation": "Parolanızı değiştirmek üzeresiniz."
   },
   "3WXdoZ": {
     "message": "You can always change these later in settings.",
@@ -14936,11 +14984,11 @@
       ],
       [
         "src/views/board/index.tsx",
-        906
+        912
       ],
       [
         "src/views/board/index.tsx",
-        1005
+        1012
       ],
       [
         "src/views/boards/components/BoardsList.tsx",
@@ -15055,7 +15103,7 @@
         111
       ]
     ],
-    "translation": "{0} kişilik kontenjan sınırınıza ulaştınız. Daha fazla üye eklemek için lütfen planınızı yükseltin."
+    "translation": "{0} kullanıcı sınırınıza ulaştınız. Daha fazla üye eklemek için lütfen planınızı yükseltin."
   },
   "8Zjc7q": {
     "message": "Your account already has a password. You can change it from your account settings.",
@@ -15088,7 +15136,7 @@
     "origin": [
       [
         "src/views/onboarding/select-plan/index.tsx",
-        276
+        285
       ]
     ],
     "translation": "Avatarınız"
@@ -15100,7 +15148,7 @@
     "origin": [
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        407
+        409
       ]
     ],
     "translation": "Panolarınız içe aktarıldı."
@@ -15160,7 +15208,7 @@
     "origin": [
       [
         "src/views/settings/IntegrationsSettings.tsx",
-        206
+        208
       ]
     ],
     "translation": "GitHub hesabınız bağlı."
@@ -15198,7 +15246,8 @@
         "src/views/settings/components/ChangePasswordConfirmation.tsx",
         92
       ]
-    ]
+    ],
+    "translation": "Parolanız belirlendi."
   },
   "_tOdd2": {
     "message": "Your profile image has been updated.",
@@ -15209,7 +15258,8 @@
         "src/views/settings/components/Avatar.tsx",
         177
       ]
-    ]
+    ],
+    "translation": "Profil resminiz güncellendi."
   },
   "-jbXzb": {
     "message": "Your projects have been imported.",
@@ -15218,9 +15268,10 @@
     "origin": [
       [
         "src/views/boards/components/ImportBoardsForm.tsx",
-        228
+        230
       ]
-    ]
+    ],
+    "translation": "Projeleriniz içe aktarıldı."
   },
   "FeQ1yY": {
     "message": "Your team plans the work, your agents help get it done.",
@@ -15231,7 +15282,8 @@
         "src/views/home/index.tsx",
         89
       ]
-    ]
+    ],
+    "translation": "Ekibiniz işi planlar, ajanlarınız tamamlamaya yardım eder."
   },
   "CJWDTP": {
     "message": "Your Trello account has been disconnected.",
@@ -15242,7 +15294,8 @@
         "src/views/settings/IntegrationsSettings.tsx",
         92
       ]
-    ]
+    ],
+    "translation": "Trello hesabınızın bağlantısı kesildi."
   },
   "WRsbHO": {
     "message": "Your Trello account is connected.",
@@ -15253,7 +15306,8 @@
         "src/views/settings/IntegrationsSettings.tsx",
         166
       ]
-    ]
+    ],
+    "translation": "Trello hesabınız bağlı."
   },
   "GRAGsB": {
     "message": "Your workspace",
@@ -15264,7 +15318,8 @@
         "src/views/onboarding/workspace-details/index.tsx",
         333
       ]
-    ]
+    ],
+    "translation": "Çalışma alanınız"
   },
   "j0o6ml": {
     "message": "Your workspace description",
@@ -15275,7 +15330,8 @@
         "src/views/onboarding/workspace-details/index.tsx",
         336
       ]
-    ]
+    ],
+    "translation": "Çalışma alanı açıklamanız"
   },
   "GnSSGm": {
     "message": "Your workspace description has been updated.",
@@ -15286,7 +15342,8 @@
         "src/views/settings/components/UpdateWorkspaceDescriptionForm.tsx",
         57
       ]
-    ]
+    ],
+    "translation": "Çalışma alanı açıklamanız güncellendi."
   },
   "qkjvgj": {
     "message": "Your workspace has been deleted.",
@@ -15297,7 +15354,8 @@
         "src/views/settings/components/DeleteWorkspaceConfirmation.tsx",
         33
       ]
-    ]
+    ],
+    "translation": "Çalışma alanınız silindi."
   },
   "2h4PVB": {
     "message": "Your workspace name has been updated.",
@@ -15308,7 +15366,8 @@
         "src/views/settings/components/UpdateWorkspaceNameForm.tsx",
         52
       ]
-    ]
+    ],
+    "translation": "Çalışma alanı adınız güncellendi."
   },
   "Hg1qE9": {
     "message": "Your workspace slug has been updated.",
@@ -15319,7 +15378,8 @@
         "src/views/settings/components/UpdateWorkspaceUrlForm.tsx",
         70
       ]
-    ]
+    ],
+    "translation": "Çalışma alanı slug'ınız güncellendi."
   },
   "OTxjpR": {
     "message": "your-workspace",
@@ -15334,7 +15394,8 @@
         "src/views/onboarding/workspace-details/index.tsx",
         217
       ]
-    ]
+    ],
+    "translation": "calisma-alaniniz"
   },
   "4DOCMI": {
     "message": "YouTube URL",
@@ -15345,6 +15406,7 @@
         "src/components/YouTubeEmbed/EditYouTubeModal.tsx",
         139
       ]
-    ]
+    ],
+    "translation": "YouTube URL'si"
   }
 }
